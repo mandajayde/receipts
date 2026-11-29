@@ -486,10 +486,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-09-29",
-   "outcome": "read and shelved: Failure-Transparent Agents: Benchmarking Post-Failure Reporting in Tool-Using Language Models"
-  },
-  {
    "at": "2026-09-30",
    "outcome": "read and shelved: Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution"
   },
@@ -724,6 +720,10 @@
   {
    "at": "2026-11-28",
    "outcome": "read and shelved: Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation"
+  },
+  {
+   "at": "2026-11-29",
+   "outcome": "nothing shelved: nothing new worth reading"
   }
  ]
 }
