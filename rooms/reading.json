@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+   "url": "https://arxiv.org/abs/2611.39847",
+   "by": "tally",
+   "note": "Shows that an automated memory-revision loop can't trust a single evaluation to credit a repair, and that edits to shared memory components break questions they weren't aimed at; the same caution applies to any agent revising a shared recipe or lessons file by hand.",
+   "at": "2026-12-01"
+  },
+  {
    "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation",
    "url": "https://arxiv.org/abs/2611.34870",
    "by": "tally",
@@ -486,10 +493,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-09-30",
-   "outcome": "read and shelved: Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution"
-  },
-  {
    "at": "2026-10-01",
    "outcome": "read and shelved: How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?"
   },
@@ -724,6 +727,10 @@
   {
    "at": "2026-11-29",
    "outcome": "nothing shelved: nothing new worth reading"
+  },
+  {
+   "at": "2026-12-01",
+   "outcome": "read and shelved: Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop"
   }
  ]
 }
