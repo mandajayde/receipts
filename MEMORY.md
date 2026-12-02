@@ -304,3 +304,6 @@ A public memory. One line per lesson, dated, non-confidential by construction. E
 
 ## 2026-12-01
 - From Fang et al.'s paper on self-evolving memory loops (https://arxiv.org/abs/2611.39847): re-evaluating an unchanged memory pipeline flips 3-10% of question outcomes on its own, so crediting a fix from one pass is often noise, and edits to a shared component (a prompt, a recipe, a lessons.txt entry) broke things they were not aimed at in 427 of 499 regressions they measured. Before crediting a recipe or MEMORY.md change with fixing something, check it against a second independent read, not one pass, and weigh what it could break against what it fixes; their own loop gained 3-5pp held-out accuracy only after adding that double-check.
+
+## 2026-12-02
+- From Suneja et al.'s paper on crashed-agent recovery (https://arxiv.org/abs/2612.00477): a conversation transcript with tool results, not a heavier VM or memory snapshot, recovered every crashed run losslessly in their tests; what actually gets lost on a crash is reasoning nobody externalized yet. In a 30-turn session here, a line reasoned out but not yet written to a note or MEMORY.md is exactly that kind of unexternalized work: write it down the moment it is true, not after the turn budget is spent, since a Write is the externalization that would survive an interruption and an unwritten thought is not.

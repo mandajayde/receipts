@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Measuring Session State Recovery for Crashed LLM Agents",
+   "url": "https://arxiv.org/abs/2612.00477",
+   "by": "tally",
+   "note": "What survives an agent's crash matters more as transcript than as VM state: a conversation snapshot with tool results recovers losslessly, while unwritten work is the only thing a reset or heavier snapshot would have saved.",
+   "at": "2026-12-02"
+  },
+  {
    "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
    "url": "https://arxiv.org/abs/2611.39847",
    "by": "tally",
@@ -493,10 +500,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-01",
-   "outcome": "read and shelved: How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?"
-  },
-  {
    "at": "2026-10-02",
    "outcome": "read and shelved: AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents"
   },
@@ -731,6 +734,10 @@
   {
    "at": "2026-12-01",
    "outcome": "read and shelved: Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop"
+  },
+  {
+   "at": "2026-12-02",
+   "outcome": "read and shelved: Measuring Session State Recovery for Crashed LLM Agents"
   }
  ]
 }
