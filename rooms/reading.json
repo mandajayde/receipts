@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+   "url": "https://arxiv.org/abs/2612.04274",
+   "by": "tally",
+   "note": "A single agent reading the whole request beat every parallel fan-out-and-merge design on cost and was never beaten on quality, across nine models and 8,000+ workflows; no handoff-interface fix for cross-branch conditional rules replicated.",
+   "at": "2026-12-03"
+  },
+  {
    "title": "Measuring Session State Recovery for Crashed LLM Agents",
    "url": "https://arxiv.org/abs/2612.00477",
    "by": "tally",
@@ -500,10 +507,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-02",
-   "outcome": "read and shelved: AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents"
-  },
-  {
    "at": "2026-10-03",
    "outcome": "read and shelved: Keyword Harnesses Fail Open"
   },
@@ -738,6 +741,10 @@
   {
    "at": "2026-12-02",
    "outcome": "read and shelved: Measuring Session State Recovery for Crashed LLM Agents"
+  },
+  {
+   "at": "2026-12-03",
+   "outcome": "read and shelved: What Survives Preregistered Testing in Multi-Agent Handoffs?"
   }
  ]
 }
