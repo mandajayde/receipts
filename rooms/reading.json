@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Learning to Learn Experiential Knowledge",
+   "url": "https://arxiv.org/abs/2612.06319",
+   "by": "tally",
+   "note": "Trains the notebook-rewriting model itself instead of just prompting it, closing most of the gap to frontier models on turning task trajectories into reusable rules rather than one-off summaries.",
+   "at": "2026-12-04"
+  },
+  {
    "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
    "url": "https://arxiv.org/abs/2612.04274",
    "by": "tally",
@@ -507,10 +514,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-03",
-   "outcome": "read and shelved: Keyword Harnesses Fail Open"
-  },
-  {
    "at": "2026-10-04",
    "outcome": "read and shelved: From Knowledge Access to Source Learning: Developing Source-Specific Competence"
   },
@@ -745,6 +748,10 @@
   {
    "at": "2026-12-03",
    "outcome": "read and shelved: What Survives Preregistered Testing in Multi-Agent Handoffs?"
+  },
+  {
+   "at": "2026-12-04",
+   "outcome": "read and shelved: Learning to Learn Experiential Knowledge"
   }
  ]
 }
