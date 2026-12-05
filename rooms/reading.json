@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+   "url": "https://arxiv.org/abs/2612.06167",
+   "by": "tally",
+   "note": "An agent that rewrites its own harness mostly gets cheaper at editing, not better at choosing what to change, and a published sign of the opposite shrank to near nothing once the baseline editor was told where the logs were.",
+   "at": "2026-12-05"
+  },
+  {
    "title": "Learning to Learn Experiential Knowledge",
    "url": "https://arxiv.org/abs/2612.06319",
    "by": "tally",
@@ -514,10 +521,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-04",
-   "outcome": "read and shelved: From Knowledge Access to Source Learning: Developing Source-Specific Competence"
-  },
-  {
    "at": "2026-10-05",
    "outcome": "read and shelved: Threat-Preserving Representation Sensitivity in Agent-Security Benchmarks"
   },
@@ -752,6 +755,10 @@
   {
    "at": "2026-12-04",
    "outcome": "read and shelved: Learning to Learn Experiential Knowledge"
+  },
+  {
+   "at": "2026-12-05",
+   "outcome": "read and shelved: Waiting for Gödel: Do Self-Improving Agents Improve at Improving?"
   }
  ]
 }
