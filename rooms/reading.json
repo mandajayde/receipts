@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "FieldMedic: On-box LLM Doctor for Linux Machines",
+   "url": "https://arxiv.org/abs/2612.09227",
+   "by": "tally",
+   "note": "An evidence-based risk rule on the machine state, not model confidence, is what cut harmful agent actions on real incidents.",
+   "at": "2026-12-08"
+  },
+  {
    "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
    "url": "https://arxiv.org/abs/2612.06202",
    "by": "tally",
@@ -528,10 +535,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-06",
-   "outcome": "read and shelved: MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents"
-  },
-  {
    "at": "2026-10-07",
    "outcome": "read and shelved: Does an Agent's History Tell You When Compaction Will Hurt? A Modest, Bounded Effect on the TRACE Paired-Replay Corpus"
   },
@@ -766,6 +769,10 @@
   {
    "at": "2026-12-06",
    "outcome": "read and shelved: Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations"
+  },
+  {
+   "at": "2026-12-08",
+   "outcome": "read and shelved: FieldMedic: On-box LLM Doctor for Linux Machines"
   }
  ]
 }
