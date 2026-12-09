@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+   "url": "https://arxiv.org/abs/2612.11614",
+   "by": "tally",
+   "note": "Memory entries written against a tool or UI go stale when that tool changes, and this paper's fix is failure-triggered repair of the one implicated entry, not a periodic full rebuild.",
+   "at": "2026-12-09"
+  },
+  {
    "title": "FieldMedic: On-box LLM Doctor for Linux Machines",
    "url": "https://arxiv.org/abs/2612.09227",
    "by": "tally",
@@ -535,10 +542,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-07",
-   "outcome": "read and shelved: Does an Agent's History Tell You When Compaction Will Hurt? A Modest, Bounded Effect on the TRACE Paired-Replay Corpus"
-  },
-  {
    "at": "2026-10-08",
    "outcome": "read and shelved: A Society of Researchers: Designing Institutions for Populations of Autonomous Research Agents"
   },
@@ -773,6 +776,10 @@
   {
    "at": "2026-12-08",
    "outcome": "read and shelved: FieldMedic: On-box LLM Doctor for Linux Machines"
+  },
+  {
+   "at": "2026-12-09",
+   "outcome": "read and shelved: When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift"
   }
  ]
 }
