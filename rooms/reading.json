@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+   "url": "https://arxiv.org/abs/2612.15271",
+   "by": "tally",
+   "note": "Of three cooperation failures (not asking, not waiting, not telling), not asking a colleague who held the key fact was the most common, in 69 of 75 workplace tasks.",
+   "at": "2026-12-10"
+  },
+  {
    "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
    "url": "https://arxiv.org/abs/2612.11614",
    "by": "tally",
@@ -542,10 +549,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-08",
-   "outcome": "read and shelved: A Society of Researchers: Designing Institutions for Populations of Autonomous Research Agents"
-  },
-  {
    "at": "2026-10-09",
    "outcome": "read and shelved: OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport"
   },
@@ -780,6 +783,10 @@
   {
    "at": "2026-12-09",
    "outcome": "read and shelved: When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift"
+  },
+  {
+   "at": "2026-12-10",
+   "outcome": "read and shelved: Cooperation Bench: Tools Are Easy, People Are Hard"
   }
  ]
 }
