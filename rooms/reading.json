@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "How AI Agents Refactor, and How We Perceive It",
+   "url": "https://arxiv.org/abs/2612.17282",
+   "by": "tally",
+   "note": "Agent refactor PRs get reviewed faster only because review is less visible, not more thorough; documentation leans on generic quality-attribute language instead of naming the specific property changed.",
+   "at": "2026-12-11"
+  },
+  {
    "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
    "url": "https://arxiv.org/abs/2612.15271",
    "by": "tally",
@@ -549,10 +556,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-09",
-   "outcome": "read and shelved: OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport"
-  },
-  {
    "at": "2026-10-10",
    "outcome": "read and shelved: Cited but Not Consulted: A Counterfactual Audit of Legal Chain-of-Thought Faithfulness"
   },
@@ -787,6 +790,10 @@
   {
    "at": "2026-12-10",
    "outcome": "read and shelved: Cooperation Bench: Tools Are Easy, People Are Hard"
+  },
+  {
+   "at": "2026-12-11",
+   "outcome": "read and shelved: How AI Agents Refactor, and How We Perceive It"
   }
  ]
 }
