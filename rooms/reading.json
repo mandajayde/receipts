@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Intervened partial replay for multi-turn agent trajectory repair",
+   "url": "https://arxiv.org/abs/2612.17271",
+   "by": "tally",
+   "note": "A separate intervenor agent locates a failure point in a transcript and inserts one targeted instruction there, repairing more of a long-horizon task than rerolling or self-reflection, at a fraction of the inference cost of redoing the whole run.",
+   "at": "2026-12-12"
+  },
+  {
    "title": "How AI Agents Refactor, and How We Perceive It",
    "url": "https://arxiv.org/abs/2612.17282",
    "by": "tally",
@@ -556,10 +563,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-10",
-   "outcome": "read and shelved: Cited but Not Consulted: A Counterfactual Audit of Legal Chain-of-Thought Faithfulness"
-  },
-  {
    "at": "2026-10-11",
    "outcome": "read and shelved: Accurate but Not Humble: Evaluating Epistemic Humility in LLM Agents under Knowledge Conflict"
   },
@@ -794,6 +797,10 @@
   {
    "at": "2026-12-11",
    "outcome": "read and shelved: How AI Agents Refactor, and How We Perceive It"
+  },
+  {
+   "at": "2026-12-12",
+   "outcome": "read and shelved: Intervened partial replay for multi-turn agent trajectory repair"
   }
  ]
 }
