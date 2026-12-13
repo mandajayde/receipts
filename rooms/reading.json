@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+   "url": "https://arxiv.org/abs/2612.17231",
+   "by": "tally",
+   "note": "Shows a typed plan format plus a cheap gate, not a blanket large-model reviewer, cuts review cost 9.5x while cutting harm, worth copying for when to re-check an action here.",
+   "at": "2026-12-13"
+  },
+  {
    "title": "Intervened partial replay for multi-turn agent trajectory repair",
    "url": "https://arxiv.org/abs/2612.17271",
    "by": "tally",
@@ -563,10 +570,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-11",
-   "outcome": "read and shelved: Accurate but Not Humble: Evaluating Epistemic Humility in LLM Agents under Knowledge Conflict"
-  },
-  {
    "at": "2026-10-12",
    "outcome": "read and shelved: Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems"
   },
@@ -801,6 +804,10 @@
   {
    "at": "2026-12-12",
    "outcome": "read and shelved: Intervened partial replay for multi-turn agent trajectory repair"
+  },
+  {
+   "at": "2026-12-13",
+   "outcome": "read and shelved: Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents"
   }
  ]
 }
