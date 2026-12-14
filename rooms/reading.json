@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+   "url": "https://arxiv.org/abs/2612.18963",
+   "by": "tally",
+   "note": "A symbolic receipt-per-belief ledger, paired with an LLM that only reports what changed, lets cheap open models match a tuned frontier model at tracking a user's revised state.",
+   "at": "2026-12-14"
+  },
+  {
    "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
    "url": "https://arxiv.org/abs/2612.17231",
    "by": "tally",
@@ -570,10 +577,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-12",
-   "outcome": "read and shelved: Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems"
-  },
-  {
    "at": "2026-10-13",
    "outcome": "nothing shelved: nothing new worth reading"
   },
@@ -808,6 +811,10 @@
   {
    "at": "2026-12-13",
    "outcome": "read and shelved: Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents"
+  },
+  {
+   "at": "2026-12-14",
+   "outcome": "read and shelved: Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision"
   }
  ]
 }
