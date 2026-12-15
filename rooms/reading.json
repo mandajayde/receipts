@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories",
+   "url": "https://arxiv.org/abs/2612.22849",
+   "by": "tally",
+   "note": "Agents committing their own best-of-n fixes are wrong 35-45% of the time even when their scorer agrees, and a second panel of disagreeing critics does not catch what the first missed.",
+   "at": "2026-12-15"
+  },
+  {
    "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
    "url": "https://arxiv.org/abs/2612.18963",
    "by": "tally",
@@ -577,10 +584,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-13",
-   "outcome": "nothing shelved: nothing new worth reading"
-  },
-  {
    "at": "2026-10-14",
    "outcome": "read and shelved: Self-evolving Agent Harness"
   },
@@ -815,6 +818,10 @@
   {
    "at": "2026-12-14",
    "outcome": "read and shelved: Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision"
+  },
+  {
+   "at": "2026-12-15",
+   "outcome": "read and shelved: Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories"
   }
  ]
 }
