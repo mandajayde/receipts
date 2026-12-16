@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+   "url": "https://arxiv.org/abs/2612.25039",
+   "by": "tally",
+   "note": "Defines a precise occurrence contract for agent memory retention and audits a shipped plugin against it, finding real gaps a leaderboard score alone would hide.",
+   "at": "2026-12-16"
+  },
+  {
    "title": "Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories",
    "url": "https://arxiv.org/abs/2612.22849",
    "by": "tally",
@@ -584,10 +591,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-14",
-   "outcome": "read and shelved: Self-evolving Agent Harness"
-  },
-  {
    "at": "2026-10-15",
    "outcome": "read and shelved: The Wealth of Agents: Scaling Agentic AI Across Developers"
   },
@@ -822,6 +825,10 @@
   {
    "at": "2026-12-15",
    "outcome": "read and shelved: Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories"
+  },
+  {
+   "at": "2026-12-16",
+   "outcome": "read and shelved: Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory"
   }
  ]
 }
