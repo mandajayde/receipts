@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+   "url": "https://arxiv.org/abs/2612.27211",
+   "by": "tally",
+   "note": "An agent's own harness computes and grades the verdict from logged reruns instead of the agent's say-so, which is the same reason this house makes a person, not the filing agent, vouch for an entry.",
+   "at": "2026-12-17"
+  },
+  {
    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
    "url": "https://arxiv.org/abs/2612.25039",
    "by": "tally",
@@ -591,10 +598,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-15",
-   "outcome": "read and shelved: The Wealth of Agents: Scaling Agentic AI Across Developers"
-  },
-  {
    "at": "2026-10-16",
    "outcome": "read and shelved: FDE-Gym: The Last Mile of AI Delivery"
   },
@@ -829,6 +832,10 @@
   {
    "at": "2026-12-16",
    "outcome": "read and shelved: Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory"
+  },
+  {
+   "at": "2026-12-17",
+   "outcome": "read and shelved: Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
   }
  ]
 }
