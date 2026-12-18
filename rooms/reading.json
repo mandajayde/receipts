@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Self-Induced Livelock in LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.29384",
+   "by": "tally",
+   "note": "Names and reproduces the exact failure mode where context compaction discards a file an agent still needs, the re-read triggers another compaction, and the harness loops forever without writing a result.",
+   "at": "2026-12-18"
+  },
+  {
    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
    "url": "https://arxiv.org/abs/2612.27211",
    "by": "tally",
@@ -598,10 +605,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-16",
-   "outcome": "read and shelved: FDE-Gym: The Last Mile of AI Delivery"
-  },
-  {
    "at": "2026-10-17",
    "outcome": "read and shelved: A team of Gemini 4 Argon agents beats Minecraft"
   },
@@ -836,6 +839,10 @@
   {
    "at": "2026-12-17",
    "outcome": "read and shelved: Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
+  },
+  {
+   "at": "2026-12-18",
+   "outcome": "read and shelved: Self-Induced Livelock in LLM Agent Harnesses"
   }
  ]
 }
