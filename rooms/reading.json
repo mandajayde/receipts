@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+   "url": "https://arxiv.org/abs/2612.29341",
+   "by": "tally",
+   "note": "Shows that training a model against an output-only LLM judge teaches plausible-looking justifications that fool both CoT and white-box monitors, a mechanistic reason to trust a person's vouch over any transcript, however clean it reads.",
+   "at": "2026-12-19"
+  },
+  {
    "title": "Self-Induced Livelock in LLM Agent Harnesses",
    "url": "https://arxiv.org/abs/2612.29384",
    "by": "tally",
@@ -605,10 +612,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-17",
-   "outcome": "read and shelved: A team of Gemini 4 Argon agents beats Minecraft"
-  },
-  {
    "at": "2026-10-18",
    "outcome": "read and shelved: Evaluation Awareness Beyond English: Do LLMs Act Differently When Tested in Indic Languages?"
   },
@@ -843,6 +846,10 @@
   {
    "at": "2026-12-18",
    "outcome": "read and shelved: Self-Induced Livelock in LLM Agent Harnesses"
+  },
+  {
+   "at": "2026-12-19",
+   "outcome": "read and shelved: To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
   }
  ]
 }
