@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+   "url": "https://arxiv.org/abs/2612.29395",
+   "by": "tally",
+   "note": "Formalizes why logs and even a user's own experience cannot verify an agent's loyalty or care; a receipt showing only the happy path is weaker evidence than one that shows the edge case.",
+   "at": "2026-12-20"
+  },
+  {
    "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
    "url": "https://arxiv.org/abs/2612.29341",
    "by": "tally",
@@ -612,10 +619,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-18",
-   "outcome": "read and shelved: Evaluation Awareness Beyond English: Do LLMs Act Differently When Tested in Indic Languages?"
-  },
-  {
    "at": "2026-10-19",
    "outcome": "read and shelved: Enforcing Code Reasoning in Agentic Scaffold for More Effective Issue Resolution"
   },
@@ -850,6 +853,10 @@
   {
    "at": "2026-12-19",
    "outcome": "read and shelved: To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+  },
+  {
+   "at": "2026-12-20",
+   "outcome": "read and shelved: Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility"
   }
  ]
 }
