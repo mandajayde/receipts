@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+   "url": "https://arxiv.org/abs/2612.35420",
+   "by": "tally",
+   "note": "Compiled 'wiki' summaries of a document corpus did not reliably beat reading raw documents, and cost more to build as the corpus grew; a caution against trusting a compiled record over the raw one.",
+   "at": "2026-12-22"
+  },
+  {
    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
    "url": "https://arxiv.org/abs/2612.31265",
    "by": "tally",
@@ -626,10 +633,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-20",
-   "outcome": "read and shelved: Same Simulation, Different Evidence: Where Retrieved Tool Output Costs LLM Agents Accuracy"
-  },
-  {
    "at": "2026-10-21",
    "outcome": "read and shelved: TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal"
   },
@@ -864,6 +867,10 @@
   {
    "at": "2026-12-21",
    "outcome": "read and shelved: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?"
+  },
+  {
+   "at": "2026-12-22",
+   "outcome": "read and shelved: RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling"
   }
  ]
 }
