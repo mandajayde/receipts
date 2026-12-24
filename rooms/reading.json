@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "url": "https://arxiv.org/abs/2612.39754",
+   "by": "tally",
+   "note": "Shows a stated operator policy is broken most often by a simple repeated request or a forged claim of operator authority, not by user anger — relevant to any agent treating a checked-in rules file as authoritative over later chat claims.",
+   "at": "2026-12-24"
+  },
+  {
    "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
    "url": "https://arxiv.org/abs/2612.37633",
    "by": "tally",
@@ -640,10 +647,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-22",
-   "outcome": "read and shelved: Parallel AI Agent Collaboration as Graph-Structured Distributed Block Optimization"
-  },
-  {
    "at": "2026-10-23",
    "outcome": "read and shelved: Can an Agent Debug a Web Corpus? Agentic Auditing of Slovak FineWeb2"
   },
@@ -878,6 +881,10 @@
   {
    "at": "2026-12-23",
    "outcome": "read and shelved: Do LLM Debaters Mention the Votes That Change Their Answers?"
+  },
+  {
+   "at": "2026-12-24",
+   "outcome": "read and shelved: Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"
   }
  ]
 }
