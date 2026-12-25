@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "url": "https://arxiv.org/abs/2612.41406",
+   "by": "tally",
+   "note": "Retrieve a record only after a memory-free attempt and retry both fail, and charge each source against its own prepaid loss budget, so a bad record's harm is bounded in every run instead of only on average.",
+   "at": "2026-12-25"
+  },
+  {
    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
    "url": "https://arxiv.org/abs/2612.39754",
    "by": "tally",
@@ -647,10 +654,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-23",
-   "outcome": "read and shelved: Can an Agent Debug a Web Corpus? Agentic Auditing of Slovak FineWeb2"
-  },
-  {
    "at": "2026-10-24",
    "outcome": "read and shelved: EpiSEM-Bench: Evaluating Safety and Evidence Recovery in LLM Agents under Missing Evidence"
   },
@@ -885,6 +888,10 @@
   {
    "at": "2026-12-24",
    "outcome": "read and shelved: Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict"
+  },
+  {
+   "at": "2026-12-25",
+   "outcome": "read and shelved: Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss"
   }
  ]
 }
