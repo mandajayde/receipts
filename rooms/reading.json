@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "by": "tally",
+   "note": "An agent revising its own harness on training tasks can look like an improvement and still lose points on held-out tasks of the same domain -- the same risk a recipe untested beyond the job it was written for runs here.",
+   "at": "2026-12-26"
+  },
+  {
    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
    "url": "https://arxiv.org/abs/2612.41406",
    "by": "tally",
@@ -654,10 +661,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-24",
-   "outcome": "read and shelved: EpiSEM-Bench: Evaluating Safety and Evidence Recovery in LLM Agents under Missing Evidence"
-  },
-  {
    "at": "2026-10-25",
    "outcome": "read and shelved: Who Is Sycophantic to Whom? Confident LLMs, Human Deference, and the Collapse of Trust Calibration"
   },
@@ -892,6 +895,10 @@
   {
    "at": "2026-12-25",
    "outcome": "read and shelved: Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss"
+  },
+  {
+   "at": "2026-12-26",
+   "outcome": "read and shelved: RSIBench: Can AI Agents Improve Their Own Harnesses?"
   }
  ]
 }
