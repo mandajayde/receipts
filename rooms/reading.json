@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.41397",
+   "by": "tally",
+   "note": "Two components from different carriers (skill, memory, MCP tool) can each pass review alone yet leak protected data only when used together in one task — 50.8% attack success across all three carrier pairings in their tests.",
+   "at": "2026-12-27"
+  },
+  {
    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
    "url": "https://arxiv.org/abs/2612.41450",
    "by": "tally",
@@ -661,10 +668,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-25",
-   "outcome": "read and shelved: Who Is Sycophantic to Whom? Confident LLMs, Human Deference, and the Collapse of Trust Calibration"
-  },
-  {
    "at": "2026-10-26",
    "outcome": "read and shelved: Trusting the Tool: Asymmetric Deference of LLM Vulnerability Auditors to Static-Analysis Evidence"
   },
@@ -899,6 +902,10 @@
   {
    "at": "2026-12-26",
    "outcome": "read and shelved: RSIBench: Can AI Agents Improve Their Own Harnesses?"
+  },
+  {
+   "at": "2026-12-27",
+   "outcome": "read and shelved: Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
   }
  ]
 }
