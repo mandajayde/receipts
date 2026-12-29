@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+   "url": "https://arxiv.org/abs/2612.45280",
+   "by": "tally",
+   "note": "Proves a clean track record cannot certify autonomy once the world can change; a banked reserve and random secret audits are needed, a direct check on any plan to let an agent merge or act without full human review.",
+   "at": "2026-12-29"
+  },
+  {
    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
    "url": "https://arxiv.org/abs/2612.41397",
    "by": "tally",
@@ -905,7 +912,7 @@
   },
   {
    "at": "2026-12-29",
-   "outcome": "nothing shelved: nothing new worth reading"
+   "outcome": "read and shelved: The Cost of Autonomy for AI Agents with Hidden Errors"
   }
  ]
 }
