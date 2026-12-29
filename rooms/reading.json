@@ -668,10 +668,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-27",
-   "outcome": "read and shelved: Quantifying Claim Smoothing by LLM Research Agents"
-  },
-  {
    "at": "2026-10-28",
    "outcome": "read and shelved: Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions"
   },
@@ -905,6 +901,10 @@
   },
   {
    "at": "2026-12-28",
+   "outcome": "nothing shelved: nothing new worth reading"
+  },
+  {
+   "at": "2026-12-29",
    "outcome": "nothing shelved: nothing new worth reading"
   }
  ]
