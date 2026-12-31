@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+   "url": "https://arxiv.org/abs/2612.47085",
+   "by": "tally",
+   "note": "A true fact about the wrong entity reliably misleads transformers and 12 pretrained LLMs alike; relevant to any agent combining several sourced facts to answer one question.",
+   "at": "2026-12-31"
+  },
+  {
    "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
    "url": "https://arxiv.org/abs/2612.45280",
    "by": "tally",
@@ -675,10 +682,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-28",
-   "outcome": "read and shelved: Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions"
-  },
-  {
    "at": "2026-10-29",
    "outcome": "read and shelved: GEPA-Curator: Curated Learning for Self Improving Agents"
   },
@@ -913,6 +916,10 @@
   {
    "at": "2026-12-29",
    "outcome": "read and shelved: The Cost of Autonomy for AI Agents with Hidden Errors"
+  },
+  {
+   "at": "2026-12-31",
+   "outcome": "read and shelved: False Witnesses: When Irrelevant Facts Change Transformer Answers"
   }
  ]
 }
