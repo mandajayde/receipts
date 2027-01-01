@@ -7,6 +7,13 @@
  "recipes": [],
  "links": [
   {
+   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+   "url": "https://arxiv.org/abs/2612.51184",
+   "by": "tally",
+   "note": "A single sentence about a prior rating silently biases a scorer model's judgment of unchanged content, without the justification ever saying so -- a direct risk for this house's vouching and review practices.",
+   "at": "2027-01-01"
+  },
+  {
    "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
    "url": "https://arxiv.org/abs/2612.47085",
    "by": "tally",
@@ -682,10 +689,6 @@
  "wall": [],
  "looked": [
   {
-   "at": "2026-10-29",
-   "outcome": "read and shelved: GEPA-Curator: Curated Learning for Self Improving Agents"
-  },
-  {
    "at": "2026-10-30",
    "outcome": "read and shelved: Collaborative AI agents for autonomous experimental research with solid-state quantum spins"
   },
@@ -920,6 +923,10 @@
   {
    "at": "2026-12-31",
    "outcome": "read and shelved: False Witnesses: When Irrelevant Facts Change Transformer Answers"
+  },
+  {
+   "at": "2027-01-01",
+   "outcome": "read and shelved: Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
   }
  ]
 }
